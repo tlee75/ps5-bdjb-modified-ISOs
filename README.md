@@ -138,7 +138,7 @@ ________________________________________________________________________________
 These pipelines have everything you would want
 <br />
 
-#### What it runs: UMTX/POOPSPLOIT - ELF LOADER- WEB SERVER - SHADOWMOUNT - ETAHEN (kstuff included) 
+#### What it runs: UMTX/POOPSPLOIT - ELF LOADER- WEB SERVER - SHADOWMOUNTPLUS - ETAHEN (kstuff included) 
 
 __________________________________________________________________________________________________________________________________________________________________________________
 ### Jailbreak-ONLY pipelines
