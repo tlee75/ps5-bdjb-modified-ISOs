@@ -195,6 +195,11 @@ ________________________________________________________________________________
 
 ### jar files on the iso:
 <br />
+
+#### Latest payload updates
+- shadowmountplus.jar updated to **ShadowMountPlus 1.7beta12** (by [drakmor](https://github.com/drakmor))
+- kstuff.jar updated to **kstuff-lite 1.13** (`kstuff1.13-fpkg-dr-test8-rest-fast.elf`)
+<br />
 <br />
 
 umtx1.jar (modified umtx1 jar by [me](https://github.com/Viktorious-x) to be significantly faster)
@@ -209,7 +214,7 @@ elfloader.jar ([modified elf loader jar payload](https://github.com/Viktorious-x
 etahen.jar - [BD-J Hen Loader](https://github.com/BenNoxXD/PS5-BDJ-HEN-loader) by [BenNox_XD](https://github.com/BenNoxXD) (bundled with [etaHEN](https://github.com/etaHEN/etaHEN) by [LightningMods](https://github.com/lightningmods)) (requires Elf Loader running)
 <br />
 
-kstuff.jar - [BD-J Hen Loader](https://github.com/BenNoxXD/PS5-BDJ-HEN-loader) by [BenNox_XD](https://github.com/BenNoxXD) (bundled with [kstuff-lite](https://github.com/EchoStretch/kstuff-lite) by [LightningMods](https://github.com/EchoStretch)) (requires Elf Loader running)
+kstuff.jar - [BD-J Hen Loader](https://github.com/BenNoxXD/PS5-BDJ-HEN-loader) by [BenNox_XD](https://github.com/BenNoxXD) (bundled with [kstuff-lite](https://github.com/EchoStretch/kstuff-lite) by [LightningMods](https://github.com/EchoStretch)) (updated to kstuff-lite 1.13 - kstuff1.13-fpkg-dr-test8-rest-fast.elf) (requires Elf Loader running)
 <br />
 
 websrv.jar - [websrv.elf](https://github.com/ps5-payload-dev/websrv/) by [John Törnblom aka SB](https://github.com/john-tornblom) (requires Elf Loader running)
@@ -227,7 +232,7 @@ ps5debug.jar - Debugger for the PlayStation 5, included in etahen, [ps5debug-NG]
 linux-loader.jar - autocloses Disc Player, then runs [Linux-Loader](https://github.com/ps5-linux/ps5-linux-loader) by [TheFlow](https://github.com/TheOfficialFloW) (uses modified [BDJ Henloader](https://github.com/BenNoxXD/PS5-BDJ-HEN-loader/tree/main) code (requires Elf Loader running)
 <br />
 
-shadowmount.jar - [ShadowMount](https://ko-fi.com/s/42233d1d5a) by [VoidWhisper](https://ko-fi.com/B0B11RW1NE/shop) (requires Elf Loader running)
+shadowmountplus.jar - [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus) by [drakmor](https://github.com/drakmor) (updated to ShadowMountPlus 1.7beta12) (requires Elf Loader running)
 <br />
 
 backpork.jar - [BackPork](https://github.com/BestPig/BackPork) by [BestPig](https://github.com/BestPig) (requires Elf Loader running)
@@ -393,7 +398,10 @@ Modded Warfare's tutorial about my iso is outdatded, but still useful!
 [BestPig](https://github.com/BestPig) for [BackPork](https://github.com/BestPig/BackPork)
 <br />
 
-[VoidWhisper](https://ko-fi.com/B0B11RW1NE/shop) for [ShadowMount](https://ko-fi.com/s/42233d1d5a) and [VoidShell](https://ko-fi.com/s/99aac5c463)
+[VoidWhisper](https://ko-fi.com/B0B11RW1NE/shop) for [VoidShell](https://ko-fi.com/s/99aac5c463)
+<br />
+
+[drakmor](https://github.com/drakmor) for [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)
 <br />
 
 [EarthOnion](https://github.com/earthonion/) for [np-fake-signin](https://github.com/earthonion/np-fake-signin)
