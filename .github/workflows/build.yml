@@ -58,10 +58,25 @@ jobs:
           # Recreate menu dir
           mkdir discdir/jar-payloads
 
-          # Forced menu order: pipelines first, sorted by their numeric prefix
-          while IFS= read -r pipe; do
-            cp "$SRC/jar-payloads/$pipe" discdir/jar-payloads/
-          done < <(cd "$SRC/jar-payloads" && printf '%s\n' *.pipe | LC_ALL=C sort)
+          # Forced menu order
+          cp "$SRC/jar-payloads/01.UMTX_ALL_IN_ONE-etaHEN.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/01.Poops_ALL_IN_ONE-etaHEN .pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/02.UMTX_ALL_IN_ONE-kstuff.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/02.Poops_ALL_IN_ONE-kstuff.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/03.UMTX-onionHEN.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/03.Poops-onionHEN.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/04.UMTX-elf-arsenal.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/04.Poops-elf-arsenal.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/05.UMTX-Payload-Manager.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/05.Poops-Payload-Manager.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/06.UMTX-Linux.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/06.Poops-Linux.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/07.UMTX-NormalJailbreak-etaHEN.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/07.Poops-NormalJailbreak-etaHEN.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/08.UMTX-NormalJailbreak-kstuff.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/08.Poops-NormalJailbreak-kstuff.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/09.UMTX-NormalJailbreak.pipe" discdir/jar-payloads/
+          cp "$SRC/jar-payloads/09.Poops-NormalJailbreak.pipe" discdir/jar-payloads/
 
           # Copy remaining payloads after menu
           # (anchor to the top level so only the already-copied pipelines are skipped)
