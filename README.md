@@ -198,7 +198,7 @@ ________________________________________________________________________________
 
 #### Latest payload updates
 - shadowmountplus.jar updated to **ShadowMountPlus 1.7beta12** (by [drakmor](https://github.com/drakmor))
-- kstuff.jar updated to **kstuff-lite 1.13** (`kstuff1.13-fpkg-dr-test8-rest-fast.elf`)
+- kstuff.jar updated to **kstuff-ng 1.00** (`kstuff.elf`)
 <br />
 <br />
 
@@ -214,7 +214,7 @@ elfloader.jar ([modified elf loader jar payload](https://github.com/Viktorious-x
 etahen.jar - [BD-J Hen Loader](https://github.com/BenNoxXD/PS5-BDJ-HEN-loader) by [BenNox_XD](https://github.com/BenNoxXD) (bundled with [etaHEN](https://github.com/etaHEN/etaHEN) by [LightningMods](https://github.com/lightningmods)) (requires Elf Loader running)
 <br />
 
-kstuff.jar - [BD-J Hen Loader](https://github.com/BenNoxXD/PS5-BDJ-HEN-loader) by [BenNox_XD](https://github.com/BenNoxXD) (bundled with [kstuff-lite](https://github.com/EchoStretch/kstuff-lite) by [LightningMods](https://github.com/EchoStretch)) (updated to kstuff-lite 1.13 - kstuff1.13-fpkg-dr-test8-rest-fast.elf) (requires Elf Loader running)
+kstuff.jar - [BD-J Hen Loader](https://github.com/BenNoxXD/PS5-BDJ-HEN-loader) by [BenNox_XD](https://github.com/BenNoxXD) (bundled with [kstuff-ng](https://github.com/EchoStretch/kstuff-ng) 1.00 by [EchoStretch](https://github.com/EchoStretch)) (requires Elf Loader running)
 <br />
 
 websrv.jar - [websrv.elf](https://github.com/ps5-payload-dev/websrv/) by [John Törnblom aka SB](https://github.com/john-tornblom) (requires Elf Loader running)
@@ -362,7 +362,7 @@ Modded Warfare's tutorial about my iso is outdatded, but still useful!
 [TheFlow](https://github.com/theofficialflow) for many contirbutions to the Ps5 Scene, including multiple exploits and [Ps5 linux](https://github.com/ps5-linux/ps5-linux-loader)
 <br />
 
-[Echostretch](https://github.com/EchoStretch) and all the other Contributors for [kstuff](https://github.com/EchoStretch/kstuff) ([ko-fi](https://ko-fi.com/echostretch/))
+[Echostretch](https://github.com/EchoStretch) and all the other Contributors for [kstuff-ng](https://github.com/EchoStretch/kstuff-ng) ([ko-fi](https://ko-fi.com/echostretch/))
 <br />
 
 [LightningMods](https://github.com/LightningMods) and all the other Contributors ([here](https://github.com/etaHEN/etaHEN?tab=readme-ov-file#contributors)) for [etaHEN](https://github.com/etaHEN/etaHEN) ([ko-fi](https://ko-fi.com/lightningmods)) and [Itemzflow](https://pkg-zone.com/details/ITEM00001)
