@@ -398,7 +398,7 @@ Modded Warfare's tutorial about my iso is outdatded, but still useful!
 [BestPig](https://github.com/BestPig) for [BackPork](https://github.com/BestPig/BackPork)
 <br />
 
-[VoidWhisper](https://ko-fi.com/B0B11RW1NE/shop) for [VoidShell](https://ko-fi.com/s/99aac5c463)
+[VoidWhisper](https://ko-fi.com/B0B11RW1NE/shop) for [ShadowMount](https://ko-fi.com/s/42233d1d5a) (the base for [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)) and [VoidShell](https://ko-fi.com/s/99aac5c463)
 <br />
 
 [drakmor](https://github.com/drakmor) for [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus)
